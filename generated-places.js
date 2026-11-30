@@ -2,7 +2,7 @@ window.generatedPlacesData = {
   "meta": {
     "sourceUrl": "https://maps.app.goo.gl/6kiRLdhaMThJCQia9",
     "listTitle": "Villa Beach Higuericas",
-    "lastSyncedAt": "2026-11-23T17:17:26.665Z",
+    "lastSyncedAt": "2026-11-30T18:18:03.409Z",
     "totalPlaces": 52,
     "directListEmbedAvailable": false
   },
@@ -780,7 +780,7 @@ window.generatedPlacesData = {
                   }
                 ],
                 "featured": false,
-                "distanceKm": 1.3297006360536705,
+                "distanceKm": 1.3296977042628773,
                 "walkingMinutes": 20,
                 "drivingMinutes": 3,
                 "distanceLabel": "1.3 km · 🚶 ~20 min",
@@ -2262,7 +2262,7 @@ window.generatedPlacesData = {
                   }
                 ],
                 "featured": false,
-                "distanceKm": 1.3297006360536705,
+                "distanceKm": 1.3296977042628773,
                 "walkingMinutes": 20,
                 "drivingMinutes": 3,
                 "distanceLabel": "1.3 km · 🚶 ~20 min",
