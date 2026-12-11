@@ -151,7 +151,7 @@ window.siteData = {
         ],
         pool: [
           "No correr alrededor de la piscina ni dejar a menores sin supervisión.",
-          "La piscina exterior puede climatizarse con un coste adicional de 60 EUR solicitándolo con al menos 5 días de antelación.",
+          "De octubre a mayo, la piscina exterior puede climatizarse a 26–28 °C con un coste adicional de 10 EUR por día. Como tarda varios días en alcanzar la temperatura, hay que solicitarlo con antelación.",
           "No introducir objetos de cristal ni comida en el agua.",
         ],
         bbq: [
@@ -615,7 +615,7 @@ window.siteData = {
         ],
         pool: [
           "Do not run around the pool or leave children unsupervised.",
-          "The outdoor pool can be heated for an additional 60 EUR if requested at least 5 days before arrival.",
+          "From October to May, the outdoor pool can be heated to 26–28°C for an additional €10 per day. As it takes several days to reach the desired temperature, please request it in advance.",
           "Do not bring glass objects or food into the water.",
         ],
         bbq: [
