@@ -2,7 +2,7 @@ window.generatedPlacesData = {
   "meta": {
     "sourceUrl": "https://maps.app.goo.gl/6kiRLdhaMThJCQia9",
     "listTitle": "Villa Beach Higuericas",
-    "lastSyncedAt": "2026-12-21T14:09:26.527Z",
+    "lastSyncedAt": "2026-12-28T15:30:28.507Z",
     "totalPlaces": 52,
     "directListEmbedAvailable": false
   },
